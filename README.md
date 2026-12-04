@@ -1,1 +1,3 @@
-# fictional-universe（虛構世界）
+# 源律宇宙（Yuanlu Universe）
+
+原創世界觀《源律宇宙》，包含星神、命途與神律十七境等設定。
